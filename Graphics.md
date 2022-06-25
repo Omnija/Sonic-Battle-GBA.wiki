@@ -6,17 +6,17 @@
 
 | Characters | Offsets | Compressed | Palettes |
 | ---      | ---       | ---      | ---       |
-| Sonic | | | 1AA95C |
-| Tails | | | 1AC484 |
-| Knuckles | | | 1AD6A0 |
-| Shadow | | | 1AEBF8 |
-| Amy | | | 1B01A4 |
-| Rouge | | | 1B1A3C |
-| Gamma | | | 1B2858 |
-| Cream | | | 1B3B7C |
-| Chaos | | | 1B4F8C |
-| Eggman | | | 1B57DC |
-| Emerl | | | 1B6B2C |
+| Sonic | 1AA97C | 399 - 402 | 1AA95C |
+| Tails | 1AC4A4 | 403 - 405 | 1AC484 |
+| Knuckles | 1AD6C0 | 406 - 408 | 1AD6A0 |
+| Shadow | 1AEC18 | 409 - 411 | 1AEBF8 |
+| Amy | 1B01C4 | 412 - 415  | 1B01A4 |
+| Rouge | 1B1A5C | 416 - 417 | 1B1A3C |
+| Gamma | 1B2878 | 418 - 419 + 431 | 1B2858 |
+| Cream | 1B3B9C | 420 - 422 | 1B3B7C |
+| Chaos | 1B4FAC | 423 | 1B4F8C |
+| Eggman | 1B57FC | 424 - 425 | 1B57DC |
+| Emerl | 1B6B3C | 426 - 430 | 1B6B2C |
 
 # Battle Mode Portraits
 
