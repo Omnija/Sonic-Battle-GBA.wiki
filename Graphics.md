@@ -18,6 +18,7 @@
 | Eggman | 1B57FC | 424 - 425 | 1B57DC |
 | Emerl | 1B6B3C | 426 - 430 | 1B6B2C |
 
+
 # Battle Mode Portraits
 
 | Dimensions |
@@ -26,17 +27,16 @@
 
 | Characters | Offsets | Compressed | Palettes |
 | ---      | ---       | ---      | ---       |
-| Sonic | | | |
-| Tails | | | |
-| Knuckles | | | |
-| Shadow | | |  |
-| Amy | | | |
-| Rouge | | | |
-| Gamma | | | |
-| Cream | | | |
-| Chaos | | | |
-| Eggman | | | |
-| Emerl | | | |
+| Sonic | 118B68 | 28 | 10DD04 |
+| Tails | 119124 | 29 | 10DD24 |
+| Knuckles | 1196C0 | 30 | 10DD44 |
+| Shadow | 119C94 | 31 | 10DD64 |
+| Rouge | 11A21C | 32 | 10DD84 |
+| Amy | 11A76C | 33 | 10DDa410DDa4 |
+| Cream | 11AC7C | 34 | 10DDC4 |
+| Gamma | 11B1C4 | 35 | 10DDE4 |
+| Chaos | 11B630 | 36 | 10DE04 |
+| Emerl | 11BB00 | 37 | 10DE24 |
 
 
 # Challenge/Story Portraits
@@ -56,6 +56,7 @@
 | Gamma | 1280F0 | 62 | |
 | Chaos | 128F9C | 64 | |
 | Emerl | 12A0BC | 66 | 12030C |
+
 
 # Overworld Sprites
 
