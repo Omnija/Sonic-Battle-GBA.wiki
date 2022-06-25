@@ -46,17 +46,16 @@
 
 | Characters | Offsets | Compressed | Palettes |
 | ---      | ---       | ---      | ---       |
-| Sonic | | | |
-| Tails | | | |
-| Knuckles | | | |
-| Shadow | | |  |
-| Amy | | | |
-| Rouge | | | |
-| Gamma | | | |
-| Cream | | | |
-| Chaos | | | |
-| Eggman | | | |
-| Emerl | | | |
+| Sonic | 12034C | 48 | 1201EC |
+| Tails | 1214A4 | 50 | 12020C |
+| Knuckles | 122984 | 52 | 12022C |
+| Shadow | 1239E4 | 54 | 12024C |
+| Rouge | 124B9C | 56 | 12026C |
+| Amy | 25D88 | 58 | 12028C |
+| Cream | 126F10 | 60 | 1202AC |
+| Gamma | 1280F0 | 62 | |
+| Chaos | 128F9C | 64 | |
+| Emerl | 12A0BC | 66 | 12030C |
 
 # Overworld Sprites
 
@@ -66,15 +65,14 @@
 
 | Characters | Offsets | Compressed | Palettes |
 | ---      | ---       | ---      | ---       |
-| Sonic | | | |
-| Tails | | | |
-| Knuckles | | | |
-| Shadow | | |  |
-| Amy | | | |
-| Rouge | | | |
-| Gamma | | | |
-| Cream | | | |
-| Chaos | | | |
-| Eggman | | | |
-| Emerl | | | |
+| Sonic | 184C6C | 369 | |
+| Tails | 1852E8 | 370 | |
+| Knuckles | 185A64 | 371 | |
+| Shadow | 186010 | 372|  |
+| Amy | 1866D0 | 373 | |
+| Rouge | 186CEC | 374 | |
+| Cream | 18735C  | 375 | |
+| Gamma | 187A30 | 376 | |
+| Chaos | 187F90  | 377 | |
+| Emerl | 188570 | 378 | |
 
