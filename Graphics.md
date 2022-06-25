@@ -53,8 +53,8 @@
 | Rouge | 124B9C | 56 | 12026C |
 | Amy | 125D88 | 58 | 12028C |
 | Cream | 126F10 | 60 | 1202AC |
-| Gamma | 1280F0 | 62 | |
-| Chaos | 128F9C | 64 | |
+| Gamma | 1280F0 | 62 | 1202CC |
+| Chaos | 128F9C | 64 | 1202EC |
 | Emerl | 12A0BC | 66 | 12030C |
 
 
