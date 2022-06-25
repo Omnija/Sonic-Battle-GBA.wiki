@@ -33,7 +33,23 @@
 | Emerl | | | |
 
 
-# Challenge/Story Mode Portraits
+# Challenge/Story Portraits
+
+| Characters | Offsets | Compressed | Palettes |
+| ---      | ---       | ---      | ---       |
+| Sonic | | | |
+| Tails | | | |
+| Knuckles | | | |
+| Shadow | | |  |
+| Amy | | | |
+| Rouge | | | |
+| Gamma | | | |
+| Cream | | | |
+| Chaos | | | |
+| Eggman | | | |
+| Emerl | | | |
+
+# Overworld Sprites
 
 | Characters | Offsets | Compressed | Palettes |
 | ---      | ---       | ---      | ---       |
