@@ -2,7 +2,8 @@ List of recommended tools to begin your rom hacking experience. You only need to
 
 | Programs | Descriptions | Links |
 | --- | --- | ---|
-| GBAGE | Standard for viewing images within a ROM. |https://www.hackromtools.info/gba-graphics-editor/ |
+| SBHS | Sonic Battle Hack Suite | https://github.com/phase/sbhs/releases |
+| GBAGE | Standard for viewing images within a ROM | https://www.hackromtools.info/gba-graphics-editor/ |
 | wxMedit | Cross-platform Text/Hex Editor | https://wxmedit.github.io/ |
 | Asesprite | Image Editor (Doesn't corrupt index) | https://github.com/aseprite/aseprite/releases/tag/v1.3-beta16 |
 | Gimp | Image Editor (Doesn't corrupt index) | https://www.gimp.org/ |
