@@ -65,14 +65,14 @@
 
 | Characters | Offsets | Compressed | Palettes |
 | ---      | ---       | ---      | ---       |
-| Sonic | 184C6C | 369 | |
-| Tails | 1852E8 | 370 | |
-| Knuckles | 185A64 | 371 | |
-| Shadow | 186010 | 372|  |
-| Amy | 1866D0 | 373 | |
-| Rouge | 186CEC | 374 | |
-| Cream | 18735C  | 375 | |
-| Gamma | 187A30 | 376 | |
-| Chaos | 187F90  | 377 | |
-| Emerl | 188570 | 378 | |
+| Sonic | 184C6C | 369 | 47AFB8 |
+| Tails | 1852E8 | 370 | 5283F8 |
+| Knuckles | 185A64 | 371 | 4CADD8 |
+| Shadow | 186010 | 372| 58D818 |
+| Amy | 1866D0 | 373 | 636458 |
+| Rouge | 186CEC | 374 | 5F3E38 |
+| Cream | 18735C  | 375 | 6F6A98 |
+| Gamma | 187A30 | 376 | 681A78 |
+| Chaos | 187F90  | 377 | 7336B8 |
+| Emerl | 188570 | 378 | 787CFA |
 
