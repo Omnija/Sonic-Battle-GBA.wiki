@@ -1,8 +1,8 @@
 # Dialogue Portraits
 
-| Dimensions |
-| --- |
-| 8 x 32 |
+| Dimensions | Image |
+| --- | ---|
+| 8 x 32 | ---|
 
 | Characters | Offsets | Compressed | Palettes |
 | ---      | ---       | ---      | ---       |
@@ -21,9 +21,9 @@
 
 # Battle Mode Portraits
 
-| Dimensions |
-| --- |
-| 8 x 32 |
+| Dimensions | Image |
+| --- | --- |
+| 8 x 32 |  --- |
 
 | Characters | Offsets | Compressed | Palettes |
 | ---      | ---       | ---      | ---       |
@@ -40,9 +40,9 @@
 
 
 # Challenge/Story Portraits
-| Dimensions |
-| --- |
-| 12 x 32 |
+| Dimensions | Image |
+| --- | --- |
+| 12 x 32 | ---|
 
 | Characters | Offsets | Compressed | Palettes |
 | ---      | ---       | ---      | ---       |
@@ -60,9 +60,9 @@
 
 # Overworld Sprites
 
-| Dimensions |
-| --- |
-| 4 x 36 |
+| Dimensions | Image |
+| --- | --- |
+| 4 x 36 | --- |
 
 | Characters | Offsets | Compressed | Palettes |
 | ---      | ---       | ---      | ---       |
