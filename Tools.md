@@ -1,6 +1,6 @@
 List of recommended tools to begin your rom hacking experience. You only need to choose 1 Image editor, as long as it does not corrupt palette index colours.
 
-| Name | Description | Link |
+| Programs | Descriptions | Links |
 | --- | --- | ---|
 | GBAGE | Standard for viewing images within a ROM. |https://www.hackromtools.info/gba-graphics-editor/ |
 | wxMedit | Cross-platform Text/Hex Editor | https://wxmedit.github.io/ |
