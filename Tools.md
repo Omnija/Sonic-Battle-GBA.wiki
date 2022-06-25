@@ -1,4 +1,4 @@
-These are the list of recommended tools to begin your rom hacking experience.
+List of recommended tools to begin your rom hacking experience.
 
 | Name | Description | Link |
 | --- | --- | ---|
