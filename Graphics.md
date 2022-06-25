@@ -32,7 +32,7 @@
 | Knuckles | 1196C0 | 30 | 10DD44 |
 | Shadow | 119C94 | 31 | 10DD64 |
 | Rouge | 11A21C | 32 | 10DD84 |
-| Amy | 11A76C | 33 | 10DDa410DDa4 |
+| Amy | 11A76C | 33 | 10DDa4 |
 | Cream | 11AC7C | 34 | 10DDC4 |
 | Gamma | 11B1C4 | 35 | 10DDE4 |
 | Chaos | 11B630 | 36 | 10DE04 |
