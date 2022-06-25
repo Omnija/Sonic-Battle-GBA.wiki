@@ -1,3 +1,4 @@
-This is will be a guide to rom hacking |GBA| Sonic Battle game.
-Understanding the tool, using and applying offsets and recommendations.
+# Documentation for Sonic Battle Hacking
+
+This will be an assortment of data we collectively gathered.
 
