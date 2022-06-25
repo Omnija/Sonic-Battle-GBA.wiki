@@ -1,4 +1,4 @@
-List of recommended tools to begin your rom hacking experience.
+List of recommended tools to begin your rom hacking experience. You only need to choose 1 Image editor, as long as it does not corrupt palette index colours.
 
 | Name | Description | Link |
 | --- | --- | ---|
