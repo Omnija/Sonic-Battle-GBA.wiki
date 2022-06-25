@@ -1,5 +1,3 @@
-<p>Graphics Chart</p>
-
 # Dialogue Portraits
 
 | Dimensions |
