@@ -2,7 +2,7 @@
 
 | Dimensions | Image |
 | --- | ---|
-| 8 x 32 | ---|
+| 8 x 32 | ![](https://github.com/Omnija/Sonic-Battle-GBA/blob/main/docs/dialogue_template.png?raw=true)|
 
 | Characters | Offsets | Compressed | Palettes |
 | ---      | ---       | ---      | ---       |
@@ -23,7 +23,7 @@
 
 | Dimensions | Image |
 | --- | --- |
-| 8 x 32 |  --- |
+| 8 x 32 |  ![](https://github.com/Omnija/Sonic-Battle-GBA/blob/main/docs/battle_template.png?raw=true) |
 
 | Characters | Offsets | Compressed | Palettes |
 | ---      | ---       | ---      | ---       |
