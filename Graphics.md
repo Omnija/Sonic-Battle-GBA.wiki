@@ -2,6 +2,10 @@
 
 # Dialogue Portraits
 
+| Dimensions |
+| --- |
+| 8 x 32 |
+
 | Characters | Offsets | Compressed | Palettes |
 | ---      | ---       | ---      | ---       |
 | Sonic | | | 1AA95C |
@@ -17,6 +21,10 @@
 | Emerl | | | 1B6B2C |
 
 # Battle Mode Portraits
+
+| Dimensions |
+| --- |
+| 8 x 32 |
 
 | Characters | Offsets | Compressed | Palettes |
 | ---      | ---       | ---      | ---       |
@@ -34,6 +42,9 @@
 
 
 # Challenge/Story Portraits
+| Dimensions |
+| --- |
+| 12 x 32 |
 
 | Characters | Offsets | Compressed | Palettes |
 | ---      | ---       | ---      | ---       |
@@ -50,6 +61,10 @@
 | Emerl | | | |
 
 # Overworld Sprites
+
+| Dimensions |
+| --- |
+| 4 x 36 |
 
 | Characters | Offsets | Compressed | Palettes |
 | ---      | ---       | ---      | ---       |
