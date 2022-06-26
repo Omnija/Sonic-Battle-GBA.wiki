@@ -1,6 +1,6 @@
-## Compressed
+# Compressed
 
-### Dialogue Portraits
+## Dialogue Portraits
 
 | Dimensions | Image |
 | --- | ---|
@@ -21,7 +21,7 @@
 | Emerl | 1B6B3C | 426 - 430 | 1B6B2C |
 
 
-# Battle Mode Portraits
+## Battle Mode Portraits
 
 | Dimensions | Image |
 | --- | --- |
@@ -41,7 +41,7 @@
 | Emerl | 11BB00 | 37 | 10DE24 |
 
 
-# Challenge/Story Portraits
+## Challenge/Story Portraits
 | Dimensions | Image |
 | --- | --- |
 | 12 x 32 | ---|
@@ -60,7 +60,7 @@
 | Emerl | 12A0BC | 66 | 12030C |
 
 
-# Overworld Sprites
+## Overworld Sprites
 
 | Dimensions | Image |
 | --- | --- |
@@ -79,4 +79,4 @@
 | Chaos | 187F90  | 377 | 7336B8 |
 | Emerl | 188570 | 378 | 787CFA |
 
-## Un-compressed
+# Un-compressed
