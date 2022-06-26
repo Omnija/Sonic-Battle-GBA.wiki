@@ -1,3 +1,5 @@
+## Compressed
+
 # Dialogue Portraits
 
 | Dimensions | Image |
@@ -77,3 +79,4 @@
 | Chaos | 187F90  | 377 | 7336B8 |
 | Emerl | 188570 | 378 | 787CFA |
 
+## Un-compressed
