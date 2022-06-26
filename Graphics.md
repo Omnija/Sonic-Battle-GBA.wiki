@@ -84,4 +84,4 @@
 | Name | Offsets | Dimensions | Palettes |
 | --- | --- | --- | --- |
 | Stock Icons | 3251D4 | 2 x 22 | --- |
-| Health Bar | 3221D4 |16 x 21 | --- |
+| Health Bar | 321FD4 |16 x 22 | --- |
