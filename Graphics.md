@@ -1,6 +1,6 @@
 ## Compressed
 
-# Dialogue Portraits
+### Dialogue Portraits
 
 | Dimensions | Image |
 | --- | ---|
