@@ -81,10 +81,6 @@
 
 # Un-compressed
 
-| Dimensions | Image |
-| --- | --- |
-| 2 x 22 | --- |
-
-| Name | Offsets | Compressed | Palettes |
+| Name | Offsets | Dimensions | Palettes |
 | --- | --- | --- | --- |
-| Stock Icons | 3251D4 | --- | --- |
+| Stock Icons | 3251D4 | 2 x 22 | --- |
