@@ -21,7 +21,7 @@
 | Emerl | 1B6B3C | 426 - 430 | 1B6B2C |
 
 
-## Battle Mode Portraits
+## Battle Portraits
 
 | Dimensions | Image |
 | --- | --- |
