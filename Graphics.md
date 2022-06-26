@@ -7,7 +7,7 @@
 | 8 x 32 | ![](https://github.com/Omnija/Sonic-Battle-GBA/blob/main/docs/dialogue_template.png?raw=true)|
 
 | Characters | Offsets | Compressed | Palettes |
-| ---      | ---       | ---      | ---       |
+| --- | --- | --- | --- |
 | Sonic | 1AA97C | 399 - 402 | 1AA95C |
 | Tails | 1AC4A4 | 403 - 405 | 1AC484 |
 | Knuckles | 1AD6C0 | 406 - 408 | 1AD6A0 |
@@ -28,7 +28,7 @@
 | 8 x 32 |  ![](https://github.com/Omnija/Sonic-Battle-GBA/blob/main/docs/battle_template.png?raw=true) |
 
 | Characters | Offsets | Compressed | Palettes |
-| ---      | ---       | ---      | ---       |
+| --- | --- | --- | --- |
 | Sonic | 118B68 | 28 | 10DD04 |
 | Tails | 119124 | 29 | 10DD24 |
 | Knuckles | 1196C0 | 30 | 10DD44 |
@@ -47,7 +47,7 @@
 | 12 x 32 | ---|
 
 | Characters | Offsets | Compressed | Palettes |
-| ---      | ---       | ---      | ---       |
+| --- | --- | --- | --- |
 | Sonic | 12034C | 48 | 1201EC |
 | Tails | 1214A4 | 50 | 12020C |
 | Knuckles | 122984 | 52 | 12022C |
@@ -67,7 +67,7 @@
 | 4 x 36 | --- |
 
 | Characters | Offsets | Compressed | Palettes |
-| ---      | ---       | ---      | ---       |
+| --- | --- | --- | --- |
 | Sonic | 184C6C | 369 | 47AFB8 |
 | Tails | 1852E8 | 370 | 5283F8 |
 | Knuckles | 185A64 | 371 | 4CADD8 |
@@ -80,3 +80,11 @@
 | Emerl | 188570 | 378 | 787CFA |
 
 # Un-compressed
+
+| Dimensions | Image |
+| --- | --- |
+| 2 x 22 | --- |
+
+| Name | Offsets | Compressed | Palettes |
+| --- | --- | --- | --- |
+| Stock Icons | 3251D4 | --- | --- |
