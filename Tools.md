@@ -19,9 +19,9 @@ Note: You only need to choose 1 image editor, as long as it does not corrupt pal
 
 | Resources | Descriptions | Links|
 | --- | --- | --- |
+| Hex Edit | Information | http://info.sonicretro.org/Sonic_Battle/Technical_information|
 | GBAGE | Tutorial/Guide | https://gamebanana.com/tuts/14678|
-| GBAGE | Tool Tutorial | https://github.com/FireEmblemUniverse/ultimate-tutorial-2/blob/master/gfx/gbage.md |
-| Sappy | Tool Tutorial | https://docs.google.com/document/d/1XGzuJIwSVVALBcpNjEjD9eRRWjFpOfnvRbSXk1DO8II/edit|
-| Hex Editing | Information | http://info.sonicretro.org/Sonic_Battle/Technical_information|
+| GBAGE | Tutorial | https://github.com/FireEmblemUniverse/ultimate-tutorial-2/blob/master/gfx/gbage.md |
+| Sappy | Tutorial | https://docs.google.com/document/d/1XGzuJIwSVVALBcpNjEjD9eRRWjFpOfnvRbSXk1DO8II/edit|
 
 
