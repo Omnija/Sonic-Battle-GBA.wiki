@@ -110,3 +110,47 @@
 | Shockwave Dust Bottom Left | ab0038 | --- | --- |
 | Shockwave Dust Right | ab1038 | --- | --- |
 | Shockwave Dust Top Left | ab2038 | --- | --- |
+
+### Tails
+| Name | Offsets | Dimensions | Palettes |
+| --- | --- | --- | --- |
+| Bomb | ad4e38 | --- | --- |
+| Finger Flick | ad0638 | --- | --- |
+| Energy Shot | ad2638 | --- | --- |
+
+### Knuckles
+| Name | Offsets | Dimensions | Palettes |
+| --- | --- | --- | --- |
+| Rock | ad6238 | --- | --- |
+| Bomb |adfa38 | --- | --- |
+
+### Shadow
+| Name | Offsets | Dimensions | Palettes |
+| --- | --- | --- | --- |
+| --- | --- | --- | --- |
+
+### Rouge
+| Name | Offsets | Dimensions | Palettes |
+| --- | --- | --- | --- |
+| --- | --- | --- | --- |
+
+### Amy
+| Name | Offsets | Dimensions | Palettes |
+| --- | --- | --- | --- |
+| --- | --- | --- | --- |
+
+### Cream
+| Name | Offsets | Dimensions | Palettes |
+| --- | --- | --- | --- |
+| --- | --- | --- | --- |
+
+### Gamma
+| Name | Offsets | Dimensions | Palettes |
+| --- | --- | --- | --- |
+| --- | --- | --- | --- |
+
+### Emerl
+| Name | Offsets | Dimensions | Palettes |
+| --- | --- | --- | --- |
+| --- | --- | --- | --- |
+
