@@ -1,4 +1,4 @@
-# Stats Modifier
+# Stats
 
 ### Sonic
 
