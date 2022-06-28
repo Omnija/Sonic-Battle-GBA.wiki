@@ -1,4 +1,4 @@
-# Attacking Animations
+# Attacking
 
 ### Sonic
 
