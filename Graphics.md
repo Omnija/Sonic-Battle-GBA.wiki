@@ -132,17 +132,22 @@
 ### Rouge
 | Name | Offsets | Dimensions | Palettes |
 | --- | --- | --- | --- |
-| --- | --- | --- | --- |
+| Kick Swing | afb438 | --- | --- |
+| Energy Ball | afe838 | --- | --- |
+| Bat Balloon | b00838 | --- | --- |
 
 ### Amy
 | Name | Offsets | Dimensions | Palettes |
 | --- | --- | --- | --- |
-| --- | --- | --- | --- |
+| Tornado | b02038 | --- | --- |
+| Bomb | b0d838 | --- | --- |
 
 ### Cream
 | Name | Offsets | Dimensions | Palettes |
 | --- | --- | --- | --- |
-| --- | --- | --- | --- |
+| Chao Tornado | b0e838 | --- | --- |
+| Tornado | b17c38 | --- | --- |
+| Chao Rocket | b1c038 | --- | --- |
 
 ### Gamma
 | Name | Offsets | Dimensions | Palettes |
