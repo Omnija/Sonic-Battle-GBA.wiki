@@ -81,8 +81,32 @@
 
 # Un-compressed
 
+## Miscellaneous
+
 | Name | Offsets | Dimensions | Palettes |
 | --- | --- | --- | --- |
 | Stock Icons | 3251D4 | 2 x 22 | --- |
 | Health Bar | 321FD4 |16 x 22 / 32 x 11 | --- |
 | Title Trademarks | 426880 | 18 x 7 | --- |
+
+## Character Effects
+
+### Sonic
+| Name | Offsets | Dimensions | Palettes |
+| --- | --- | --- | --- |
+| Dash Step Dust | aa7bd8 | --- | --- |
+| Dash Attack | aaa038 | --- | --- |
+| Ring Bomb | aab038 | --- | --- |
+| Spindash | aab838 | --- | --- |
+| Shockwave Bottom Left | ab3238 | --- | --- |
+| Shockwave Left | ab6a38 | --- | --- |
+| Shockwave Down | ab8638 | --- | --- |
+| Shockwave Up | abd838 | --- | --- |
+| Shockwave Aerial Left | ac3038 | --- | --- |
+| Shockwave Aerial Down | ac6c38 | --- | --- |
+| Shockwave Aerial Up | aca838 | --- | --- |
+| Unsure | Beyond | This | Point |
+| Shockwave Dust Left | aad038 | --- | --- |
+| Shockwave Dust Bottom Left | ab0038 | --- | --- |
+| Shockwave Dust Right | ab1038 | --- | --- |
+| Shockwave Dust Top Left | ab2038 | --- | --- |
