@@ -91,6 +91,17 @@
 
 ## Character Effects
 
+### Misc
+| Name | Offsets | Dimensions | Palettes |
+| Dash | A941D8 | --- | --- |
+| Shield | a96218 | --- | --- |
+| Death Effect | a9c078 | --- | --- |
+| Lightning Instant Kill | a9f8bf | --- | --- |
+| Heavy Attack Dust | aa43d8 | --- | --- |
+| Unsure | Beyond | This | Point |
+| Explosion Effects | acee38 | --- | --- |
+| Missles | ad4638 | --- | --- |
+
 ### Sonic
 | Name | Offsets | Dimensions | Palettes |
 | --- | --- | --- | --- |
