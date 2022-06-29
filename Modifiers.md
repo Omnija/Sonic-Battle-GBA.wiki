@@ -12,6 +12,8 @@
 | Dash Distance/Speed (?) | 530D0 | 04 | --- |
 | Dash Jump Height | 530D0 | 0C | --- |
 | Dash End State | 53150 | 04 | --- |
+| Healing End State | 54900 | 08 | --- |
+| Ground Shot | ED68F0 | 0D | --- |
 
 ### Tails
 
