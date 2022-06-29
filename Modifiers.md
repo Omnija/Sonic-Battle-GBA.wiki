@@ -11,6 +11,8 @@
 | Jump Speed | 53240 | 0D | --- |
 | Dash Distance/Speed (?) | 530D0 | 04 | --- |
 | Dash Jump Height | 530D0 | 0C | --- |
+| Air Action End State | 53330 | 00 | --- |
+| Air Action Length | 53310 | 00 | --- |
 | Dash End State | 53150 | 04 | --- |
 | Healing End State | 54900 | 08 | --- |
 | Ground Shot | ED68F0 | 0D | --- |
