@@ -17,7 +17,11 @@
 
 | Action | Offsets | Value | Image |
 | --- | --- | --- | --- |
-| --- | --- | --- | --- |
+| Acceleration | 54AB0 | 02 | --- |
+| Movement Speed | 54AB0 | 09 | --- |
+| Landing Lag | 54DE0 | --- | --- |
+| Jump Height | 54D50 | --- | --- |
+| Jump Speed | 54D60 | --- | --- |
 
 ### Shadow
 
