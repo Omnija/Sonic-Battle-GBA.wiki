@@ -28,6 +28,10 @@
 | Dash Distance | 54BC0 | 00 | --- |
 | Dash Speed | 54BC0 | 02 | --- |
 | Dash Jump Height | 54BC0 | 08 | --- |
+| Air Action Height | 54E30 | 0C | --- |
+| Air Action Length | 54E40 | 03 | --- |
+| Healing End State | 56720 | 04 | --- |
+
 
 ### Shadow
 
