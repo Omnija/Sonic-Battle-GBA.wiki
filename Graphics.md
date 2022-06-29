@@ -93,6 +93,7 @@
 
 ### Misc
 | Name | Offsets | Dimensions | Palettes |
+| --- | --- | --- | --- |
 | Dash | A941D8 | --- | --- |
 | Shield | a96218 | --- | --- |
 | Death Effect | a9c078 | --- | --- |
