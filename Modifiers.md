@@ -4,7 +4,14 @@
 
 | Action | Offsets | Value | Image |
 | --- | --- | --- | --- |
-| --- | --- | --- | --- |
+| Acceleration | 52FD0 | 09 | --- |
+| Movement Speed | 52FE0 | 05 | --- |
+| Landing Lag | 532A0 | 0C | --- |
+| Jump Height | 53240 | 00 | --- |
+| Jump Speed | 53240 | 0D | --- |
+| Dash Distance/Speed (?) | 530D0 | 04 | --- |
+| Dash Jump Height | 530D0 | 0C | --- |
+| Dash End State | 53150 | 04 | --- |
 
 ### Tails
 
