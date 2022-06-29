@@ -22,6 +22,9 @@
 | Landing Lag | 54DE0 | --- | --- |
 | Jump Height | 54D50 | --- | --- |
 | Jump Speed | 54D60 | --- | --- |
+| Dash Distance | 54BC0 | 00 | --- |
+| Dash Speed | 54BC0 | 02 | --- |
+| Dash Jump Height | 54BC0 | 08 | --- |
 
 ### Shadow
 
