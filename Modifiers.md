@@ -15,7 +15,6 @@
 | Air Action Length | 53310 | 00 | --- |
 | Dash End State | 53150 | 04 | --- |
 | Healing End State | 54900 | 08 | --- |
-| Ground Shot | ED68F0 | 0D | --- |
 
 ### Tails
 
