@@ -127,7 +127,17 @@
 ### Shadow
 | Name | Offsets | Dimensions | Palettes |
 | --- | --- | --- | --- |
-| --- | --- | --- | --- |
+| Left Hand | ae1438 | --- | --- |
+| Right Hand | ae3238 | --- | --- |
+| Rad Fire Slide | ae5438 | --- | --- |
+| Warp | ae9c38 | --- | --- |
+| Chaos Blast | aea838 | --- | --- |
+| Snap | af3c38 | --- | --- |
+| Bomb | af6c38 | --- | --- |
+| Punch Chaos Energy | af9038 | --- | --- |
+| Unsure | Beyond | This | Point |
+| Warp | afa838 | --- | --- |
+| Slide | ae8038 | --- | --- |
 
 ### Rouge
 | Name | Offsets | Dimensions | Palettes |
