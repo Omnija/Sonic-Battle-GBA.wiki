@@ -1,3 +1,6 @@
+Temperary Link
+https://github.com/phase/sbhs/issues/7
+
 # Attacking
 
 ### Sonic
