@@ -1,6 +1,9 @@
 Temperary Link
 https://github.com/phase/sbhs/issues/7
 
+Extended List
+https://github.com/LavenderTheGreat/bunnysuit/blob/master/addresslist.md
+
 # Attacking
 
 ### Sonic
