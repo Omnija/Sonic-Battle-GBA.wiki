@@ -33,6 +33,20 @@
 | Healing End State | 56720 | 04 | --- |
 
 
+### Knuckles
+
+| Action | Offsets | Value | Image |
+| --- | --- | --- | --- |
+| Acceleration | 568F0 | 02 | --- |
+| Movement Speed | 568F0 | 09 | --- |
+| Landing Lag | 56BD0 | 00 | --- |
+| Jump Height | 56B60 | 04 | --- |
+| Jump Speed | 56B70 | 02 | --- |
+| Dash Distance | 56A70 | 04 | --- |
+| Dash Speed | 56A70 | 03 | --- |
+| Healing End State | 58370 | 00 | --- |
+
+
 ### Shadow
 
 | Action | Offsets | Value | Image |
