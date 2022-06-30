@@ -51,7 +51,14 @@
 
 | Action | Offsets | Value | Image |
 | --- | --- | --- | --- |
-| --- | --- | --- | --- |
+| Acceleration | 58540 | 08 | --- |
+| Movement Speed | 58550 | 05 | --- |
+| Landing Lag | 588D0 | 00 | --- |
+| Jump Height | 58850 | 0C | --- |
+| Jump Speed | 58860 | 09 | --- |
+| Dash Distance | 586C0 | 0C | --- |
+| Dash Speed | 56A70 | 03 | --- |
+| Healing End State | 59E80 | 0C | --- |
 
 
 ### Rouge
