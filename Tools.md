@@ -1,6 +1,8 @@
 List of recommended `Tools & Guides` to begin your rom hacking experience. 
 
-Note: You only need to choose 1 image editor, as long as it does not corrupt palette index colours. PaintdotNet will also corrupt index palettes, and if you have to use it... make sure to create layers and export to gimp to work around that.
+>Note: You only need to choose 1 image editor, as long as it does not corrupt palette index colours. 
+
+>PaintdotNet will also corrupt index palettes, and if you have to use it... make sure to create layers then copy paste and export with gimp.
 
 ## Tools
 
