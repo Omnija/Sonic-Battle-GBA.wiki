@@ -85,7 +85,7 @@
 
 | Name | Offsets | Dimensions | Palettes |
 | --- | --- | --- | --- |
-| Stock Icons | 3251D4 | 2 x 22 | --- |
+| Stock Icons | 3251D4 | 2 x 22 | Character Dependent |
 | Health Bar | 321FD4 |16 x 22 / 32 x 11 | --- |
 | Title Trademarks | 426880 | 18 x 7 | --- |
 
