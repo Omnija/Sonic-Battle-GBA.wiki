@@ -62,9 +62,9 @@
 
 ## Overworld Sprites
 
-| Dimensions | Image |
-| --- | --- |
-| 4 x 36 | --- |
+| Dimensions |
+| --- |
+| 4 x 36 |
 
 | Characters | Offsets | Compressed | Palettes |
 | --- | --- | --- | --- |
