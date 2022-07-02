@@ -101,7 +101,7 @@
 | Heavy Attack Dust | aa43d8 | --- | BF2058 |
 | Unsure | Beyond | This | Point |
 | Explosion Effects | acee38 | --- | --- |
-| Missles | ad4638 | --- | --- |
+| Missiles | ad4638 | --- | --- |
 
 ### Sonic
 | Name | Offsets | Dimensions | Palettes |
