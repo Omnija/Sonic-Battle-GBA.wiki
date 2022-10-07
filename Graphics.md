@@ -87,6 +87,11 @@
 | Title Trademarks | 426880 | 18 x 7 | --- |
 
 ## Stock Icons
+| Dimensions | Image |
+| --- | --- |
+| --- | ![sonic](https://user-images.githubusercontent.com/5616878/194543140-83c76c5d-8683-4a7e-994b-235c05fcaead.png) |
+
+| 8 x 32 | ![](https://github.com/Omnija/Sonic-Battle-GBA/blob/main/docs/dialogue_template.png?raw=true)|
 | Name | Offsets | Dimensions | Palettes |
 | --- | --- | --- | --- |
 | All | 3251D4 | 2 x 22 | Character Dependent |
