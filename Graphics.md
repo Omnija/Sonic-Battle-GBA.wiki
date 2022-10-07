@@ -91,16 +91,16 @@
 | --- | --- | --- | --- |
 | All | 3251D4 | 2 x 22 | Character Dependent |
 | --- | --- | --- | --- |
-| Sonic | 3251D4 | 2 x 2 | 10DD04 |
-| Tails | 325254 | 2 x 2 | 10DD24 |
-| Knuckles | 3252D4 | 2 x 2 | 10DD44 |
-| Shadow | 325354 | 2 x 2 | 10DD64 |
-| Rouge | 3253D4 | 2 x 2 | 10DD84 |
-| Amy | 325454 | 2 x 2 | 10DDa4 |
-| Cream | 3254D4  | 2 x 2 | 10DDC4 |
-| Gamma | 325554 | 2 x 2 | 10DDE4 |
-| Chaos | 3255D4  | 2 x 2 | 10DE04 |
-| Emerl | 325654 | 2 x 2 | 10DE24 |
+| Sonic | 3251D4 | 2 x 2 | 47AFB8 |
+| Tails | 325254 | 2 x 2 | 5283F8 |
+| Knuckles | 3252D4 | 2 x 2 | 4CADD8 |
+| Shadow | 325354 | 2 x 2 | 58D818 |
+| Rouge | 3253D4 | 2 x 2 | 5F3E38 |
+| Amy | 325454 | 2 x 2 | 636458 |
+| Cream | 3254D4  | 2 x 2 | 6F6A98 |
+| Gamma | 325554 | 2 x 2 | 681A78 |
+| Chaos | 3255D4  | 2 x 2 | 7336B8 |
+| Emerl | 325654 | 2 x 2 | 787CF8 |
 | Eggman | 3256D4 | 2 x 2 | --- |
 
 ## Character Effects
