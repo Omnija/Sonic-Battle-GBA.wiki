@@ -101,7 +101,7 @@
 | Gamma | 325554 | 2 x 2 | 681A78 |
 | Chaos | 3255D4  | 2 x 2 | 7336B8 |
 | Emerl | 325654 | 2 x 2 | 787CF8 |
-| Eggman | 3256D4 | 2 x 2 | --- |
+| Eggman | 3256D4 | 2 x 2 | 7822D8 |
 
 ## Character Effects
 
