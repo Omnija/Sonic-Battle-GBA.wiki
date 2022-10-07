@@ -100,7 +100,7 @@
 | Cream | 3254D4  | 2 x 2 | 6F6A98 |
 | Gamma | 325554 | 2 x 2 | 681A78 |
 | Chaos | 3255D4  | 2 x 2 | 7336B8 |
-| Emerl | 325654 | 2 x 2 | 787CF8 |
+| Emerl | 325654 | 2 x 2 | 47AB38 |
 | Eggman | 3256D4 | 2 x 2 | 7822D8 |
 
 ## Character Effects
