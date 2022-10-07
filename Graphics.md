@@ -90,6 +90,7 @@
 | Name | Offsets | Dimensions | Palettes |
 | --- | --- | --- | --- |
 | All | 3251D4 | 2 x 22 | Character Dependent |
+| --- | --- | --- | --- |
 | Sonic | 3251D4 | 2 x 2 | 10DD04 |
 | Tails | 325254 | 2 x 2 | 10DD24 |
 | Knuckles | 3252D4 | 2 x 2 | 10DD44 |
