@@ -81,13 +81,26 @@
 
 # Un-compressed
 
-## Miscellaneous
-
 | Name | Offsets | Dimensions | Palettes |
 | --- | --- | --- | --- |
-| Stock Icons | 3251D4 | 2 x 22 | Character Dependent |
 | Health Bar | 321FD4 |16 x 22 / 32 x 11 | --- |
 | Title Trademarks | 426880 | 18 x 7 | --- |
+
+## Stock Icons
+| Name | Offsets | Dimensions | Palettes |
+| --- | --- | --- | --- |
+| All | 3251D4 | 2 x 22 | Character Dependent |
+| Sonic | 3251D4 | 2 x 2 | 10DD04 |
+| Tails | 325254 | 2 x 2 | 10DD24 |
+| Knuckles | 3252D4 | 2 x 2 | 10DD44 |
+| Shadow | 325354 | 2 x 2 | 10DD64 |
+| Rouge | 3253D4 | 2 x 2 | 10DD84 |
+| Amy | 325454 | 2 x 2 | 10DDa4 |
+| Cream | 3254D4  | 2 x 2 | 10DDC4 |
+| Gamma | 325554 | 2 x 2 | 10DDE4 |
+| Chaos | 3255D4  | 2 x 2 | 10DE04 |
+| Emerl | 325654 | 2 x 2 | 10DE24 |
+| Eggman | 3256D4 | 2 x 2 | --- |
 
 ## Character Effects
 
