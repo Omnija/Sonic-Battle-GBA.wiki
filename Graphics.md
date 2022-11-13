@@ -174,7 +174,7 @@
 | --- | --- | --- | --- |
 | Kick Swing | afb438 | --- | --- |
 | Energy Ball | afe838 | --- | --- |
-| Bat Balloon | b00838 | --- | --- |
+| Bat Balloon | b00838 | 4 x 48 | 5F3E38 |
 
 ### Amy
 | Name | Offsets | Dimensions | Palettes |
