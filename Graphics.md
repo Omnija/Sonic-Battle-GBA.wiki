@@ -62,9 +62,9 @@
 
 ## Overworld Sprites
 
-| Dimensions |
-| --- |
-| 4 x 36 |
+| Dimensions | Image |
+| --- | --- |
+| 4 x 36 | ![Sonic](https://user-images.githubusercontent.com/5616878/209992224-592d5e3a-91c5-4961-a612-9d5d6bead894.gif) |
 
 | Characters | Offsets | Compressed | Palettes |
 | --- | --- | --- | --- |
