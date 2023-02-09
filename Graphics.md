@@ -44,7 +44,7 @@
 ## Challenge/Story Portraits
 | Dimensions | Image |
 | --- | --- |
-| 12 x 32 | ---|
+| 12 x 32 | ![Sonic Large Portrait](https://user-images.githubusercontent.com/5616878/217888950-50f9b733-7ac4-46b2-9699-d8a5d805c864.png) |
 
 | Characters | Offsets | Compressed | Palettes |
 | --- | --- | --- | --- |
